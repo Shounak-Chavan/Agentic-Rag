@@ -1,0 +1,90 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies and builds
+node_modules
+dist
+dist-ssr
+build/
+wheels/
+*.egg-info
+
+# Environments, Secrets, and Local Credentials
+*.local
+.env
+.env.*
+*.env
+!.env.example
+.envrc
+.venv/
+venv/
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+*.secret
+*.secrets
+
+# Editor directories and files (IDE/OS)
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.sw?
+*~
+
+# Python-generated files & cache
+__pycache__/
+*.py[oc]
+*.pkl
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Notebook and Local RAG artifacts
+.ipynb_checkpoints/
+notebooks/*.pkl
+rag/*.pkl
+app/rag/*.pkl
+chroma/
+chromadb/
+qdrant_storage/
+
+# Datasets and local scripts
+data/
+dataset/
+dataset/kumbh_rag_dataset/
+scripts/
+evaluate.py
+workflow.png
+
+# Alembic
+alembic/versions/*.pyc
+
+# Docker
+docker-compose.override.yml
+
+# GitHub Actions / CI/CD
+.github/workflows/*.log
+
+Project 2.jpeg
+Organised_Data.txt
+ChatBot_Data.txt

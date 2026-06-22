@@ -1,0 +1,73 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.pkl
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+venv/
+
+# Secrets and local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+*.secret
+*.secrets
+
+# Notebook artifacts
+.ipynb_checkpoints/
+notebooks/*.pkl
+
+# Local RAG artifacts
+rag/*.pkl
+app/rag/*.pkl
+chroma/
+chromadb/
+qdrant_storage/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Scraped source dataset (copyright/licensing risk for public repo)
+dataset/kumbh_rag_dataset/
+
+# Alembic
+alembic/versions/*.pyc
+
+# Docker
+docker-compose.override.yml
+
+# GitHub Actions / CI/CD
+.github/workflows/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+data/
+dataset/
+scripts/
+evaluate.py
+workflow.png
